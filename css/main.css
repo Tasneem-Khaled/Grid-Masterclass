@@ -1,0 +1,402 @@
+/* global styles */
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0px;
+    font-family: "Arvo", serif;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0px;
+}
+
+li {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+img {
+    width: 100%;
+}
+
+span {
+    font-family: "Montserrat", sans-serif;
+    letter-spacing: 1px;
+}
+
+.content {
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* for all page */
+
+h3,
+h2 {
+    font-weight: 400;
+    margin: 0;
+    font-family: "Arvo", serif;
+    font-size: 22px;
+    line-height: 32px;
+    color: rgb(51, 51, 51);
+    margin: 10px 0px 20px;
+}
+
+p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    line-height: 26px;
+    color: rgb(159, 163, 167);
+    margin: 0;
+}
+
+.content-text {
+    width: 40%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    text-align: start;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.card-1,
+.card-10 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* main */
+
+.cards-group {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.card-1 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-1;
+    background-color: white;
+    padding-inline: 25px;
+}
+
+.card-1 img {
+    width: 35%;
+    margin-top: 40px;
+    align-self: flex-end;
+}
+
+.card-2 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-2;
+    background-color: #F7F8F9;
+    padding-inline: 15px;
+}
+
+.card-2 a{
+    text-decoration: underline;
+    font-size: 14px;
+    line-height: 26px;
+    color: rgb(39, 185, 194);
+}
+
+h1{
+    font-weight: 400;
+    margin: 0;
+    font-family: "Arvo", serif;
+    font-size: 48px;
+    line-height: 60px;
+    color: rgb(51, 51, 51);
+    margin: 10px 0px 20px;
+}
+
+.card-3 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-3;
+    background-color: #F05638;
+}
+
+.card-3 h2{
+    font-weight: 700;
+    color: white;
+}
+
+.card-3 a{
+    font-size: 13px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    color: rgb(255, 200, 10);
+    font-weight: 700;
+}
+
+
+.card-4 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-4;
+    background-color: white;
+    padding: 68px 30px 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+.content-mix{
+    width: 40%;
+    display: flex;
+    align-items: start;
+    justify-content: end;
+    flex-direction: column;
+    text-align: start;
+    position: relative;
+    align-self: flex-end;
+}
+
+.content-mix img{
+    margin-top: 18px;
+    width: 170%;
+    position: relative;
+    right: 107%;
+}
+
+.card-4 a{
+    font-size: 13px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    color: rgb(39, 185, 194);
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.card-1 span , .card-2 span ,.card-4 span{
+    color: rgb(159, 163, 167);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.card-5 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-5;
+    background-color: #8F76BC;
+    overflow: hidden;
+    align-items: start;
+    padding: 40px 15px 70px;
+}
+.img-group{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+    background-color: #8166B0;
+    border-radius: 50%;
+    width: 370px;
+    height: 370px;
+}
+.img-group span{
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 20px;
+    color: white;
+}
+.card-5 .img-group div{
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    line-height: 23px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-radius: 40px;
+    padding-inline: 20px;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+} 
+
+.img-group div img{
+    width: 15px;
+}
+.img-group img{
+    width: 70%;
+    position: relative;
+}
+
+.card-5 h3{
+    font-size: 32px;
+    line-height: 36px;
+    letter-spacing: 0.5px;
+    color: white;
+    font-weight: 700;
+}
+.card-5 p{
+    font-size: 14px;
+    line-height: 26px;
+    color: white;
+    font-weight: 400;
+}
+.card-5 button{
+    padding: 14px 28px;
+    border: 0;
+    background-color: #FFC80A;
+    font-size: 12px;
+    line-height: 26px;
+    font-weight: 700;
+    margin-top: 30px;
+    border-radius: 40px;
+    letter-spacing: 2px;
+}
+
+.card-6 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-6;
+    background-color: #F7F8F9;
+}
+.card-6 img{
+    position: relative;
+    right: 30px;
+}
+.card-6 a{
+    font-size: 13px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    color: rgb(39, 185, 194);
+    font-weight: 700;
+}
+.card-7 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-7;
+    background-color: #93B6B7;
+    padding-top: 30px;
+    overflow: hidden;
+    align-items: end;
+    position: relative;
+}
+.card-7 span{
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 9px;
+    background-color: #fa684f;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    padding-inline: 10px;
+    position: absolute;
+    left: 30px;
+    top: 20px;
+}
+.card-7 h3{
+    color: white;
+    font-weight: 700;
+    padding-block: 31px;
+}
+
+.card-7 img[alt="ux"]{
+    position: absolute;
+    width: 75%;
+    z-index: 0;
+    bottom: 0;
+}
+.card-7 img[alt="ipad pro"]{
+    position: relative;
+    right: 14%;
+    z-index: 2;
+    bottom: 0;
+}
+
+.card-8 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-8;
+    background-color: #38D5F4;
+    position: relative;
+    overflow: hidden;
+    align-items: center;
+}
+
+.card-8 .content h3{
+    color: white;
+}
+.card-8 .content{
+    background-color: #35CFED;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    color: white;
+    position: relative;
+}
+.card-8 .content img{
+    width: 15%;
+}
+
+.card-9 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-9;
+    background-color: #F7F8F9;
+}
+
+.card-9 span{
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 9px;
+    background-color: #7BC424;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    padding-inline: 10px;
+} 
+.card-10 {
+    height: 100%;
+    width: 100%;
+    grid-area: card-10;
+    background-color: #2C2C2C;
+    justify-content: flex-end;
+    overflow: hidden;
+    color: white;
+    position: relative;
+    padding-right: 70px;
+}
+.card-10 img{
+    width: 37%;
+    position: absolute;
+    left: 20px;
+}
+.card-10 h3{
+    color: white;
+}
